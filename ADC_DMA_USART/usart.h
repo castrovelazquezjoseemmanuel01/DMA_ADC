@@ -1,0 +1,6 @@
+#ifndef USART_H
+#define USART_H
+#include <stdint.h>
+void usart_init(void);
+void usart_send_number(uint16_t n);
+#endif
